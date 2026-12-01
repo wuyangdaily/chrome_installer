@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 158.0.8127.89 at 2026-12-01 01:52:34
+> 📝 Auto Update Chrome 158.0.8127.89 at 2026-12-01 16:11:37
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -71,17 +71,17 @@ b6a13cc3317b131bfe1c47354b81adf4e983ed5f804063a25d47697a47b8b4d8  x86_160.0.8171
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `160.0.8193.0` | 427.02 MB | `073473539880c6ce...` | [下载](https://dl.google.com/release2/chrome/iywv6thewlryd623adnp4vhdt4_160.0.8193.0/160.0.8193.0_chrome_installer_uncompressed.exe) |
-| x64 | `160.0.8193.0` | 517.66 MB | `7fd61a399ce6cea2...` | [下载](https://dl.google.com/release2/chrome/hl47kt35njzk5cqaymmhinysai_160.0.8193.0/160.0.8193.0_chrome_installer_uncompressed.exe) |
-| arm64 | `160.0.8193.0` | 488.51 MB | `f35b1c36b8a6f3f3...` | [下载](https://dl.google.com/release2/chrome/adlj2hcw2ynjhoeilxnhhx3rl5ba_160.0.8193.0/160.0.8193.0_chrome_installer_uncompressed.exe) |
+| x86 | `160.0.8195.0` | 610.27 MB | `8f2e56df35b18c91...` | [下载](https://dl.google.com/release2/chrome/ad5smcuxlphidcnelwbpnhkd77oa_160.0.8195.0/160.0.8195.0_chrome_installer_uncompressed.exe) |
+| x64 | `160.0.8195.0` | 735.2 MB | `b163ab241cfdf26c...` | [下载](https://dl.google.com/release2/chrome/ac72ar3mre2tfsgbagydxffqgicq_160.0.8195.0/160.0.8195.0_chrome_installer_uncompressed.exe) |
+| arm64 | `160.0.8194.0` | 692.54 MB | `eb057f21d6c96ec2...` | [下载](https://dl.google.com/release2/chrome/acpullxz2s77obwvffajjm3m2jca_160.0.8194.0/160.0.8194.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-073473539880c6ce6a3d567c42ad26e761602af2390e62ec8f61b2392c96edb2  x86_160.0.8193.0
-7fd61a399ce6cea264e8ecc2153d9f17665fd7ffadcdadb75fd46c7f1bafacd6  x64_160.0.8193.0
-f35b1c36b8a6f3f30c989f4b6eebc68d48b9f5ec9c884ce49a153c2fe5cd96ee  arm64_160.0.8193.0
+8f2e56df35b18c91a110cf5fb6c04b9b2d007e011ab00a7a913a9464937911e6  x86_160.0.8195.0
+b163ab241cfdf26cc21b637e7c4cfbaf5e80b2e38ef9efec9e1af60f7e90cce2  x64_160.0.8195.0
+eb057f21d6c96ec2f3883b3f449165706e78284b9c3e63eee1c2d90e58cd965c  arm64_160.0.8194.0
 ```
 
 </details>
