@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 158.0.8127.108 at 2026-12-05 21:02:52
+> 📝 Auto Update Chrome 158.0.8127.108 at 2026-12-06 05:39:01
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -71,17 +71,17 @@ d81e4f90316866cdf79fef6bc487566f9eb86865d91ac0fc3190ba1946e81be9  x86_161.0.8198
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `161.0.8202.0` | 622.19 MB | `7279cffdde5f3671...` | [下载](https://dl.google.com/release2/chrome/lowanfpi77rr57bhsnrbqkc474_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe) |
-| x64 | `161.0.8202.0` | 749.6 MB | `c7c58d78ac6ce4ac...` | [下载](https://dl.google.com/release2/chrome/g6qq6qqdshjoyjay7ko4j3k37q_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe) |
-| arm64 | `161.0.8202.0` | 695.18 MB | `cb7fc5150ac8b5dc...` | [下载](https://dl.google.com/release2/chrome/btplb6tixoeq3q4rvi4ufih37q_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe) |
+| x86 | `161.0.8203.0` | 622.22 MB | `f270d0067d0313a2...` | [下载](https://dl.google.com/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe) |
+| x64 | `161.0.8203.0` | 751.16 MB | `1aeef28a95e16416...` | [下载](https://dl.google.com/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe) |
+| arm64 | `161.0.8203.0` | 697.13 MB | `2f02ff5bb27c37c7...` | [下载](https://dl.google.com/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-7279cffdde5f3671bfbf14d75fcabc9b23a815da496a4ac1e6936140356f45d3  x86_161.0.8202.0
-c7c58d78ac6ce4acf533c9dfeaec980c1517664973ccb7edfc1bd49eaab02ca7  x64_161.0.8202.0
-cb7fc5150ac8b5dcda19f0b8cb4189128cefd955c1580b2a041ab8c18db322f5  arm64_161.0.8202.0
+f270d0067d0313a2de14ae36c4ce420d15a8bf39548d00ef138a3b2313ad3218  x86_161.0.8203.0
+1aeef28a95e164167525b9115ba462c85ccb278a5a71444562d29dd4391aae67  x64_161.0.8203.0
+2f02ff5bb27c37c7203af0832e24d4f4256be94d4037a3fef9292ee91fb864d4  arm64_161.0.8203.0
 ```
 
 </details>
