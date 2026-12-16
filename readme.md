@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-15 13:55:55
+> 📝 Auto Update Chrome 159.0.8154.108 at 2026-12-16 09:48:02
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -14,17 +14,17 @@
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `159.0.8154.59` | 422.91 MB | `7fa9f53d09e75f5a...` | [下载](https://dl.google.com/release2/chrome/amw3llaqrpzolwj2ohfx5oglly_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe) |
-| x64 | `159.0.8154.59` | 517.94 MB | `af10e9d69133d9c5...` | [下载](https://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe) |
-| arm64 | `159.0.8154.59` | 489.77 MB | `0d798e4f20c92a15...` | [下载](https://dl.google.com/release2/chrome/mmabelauq2yz2pbadhipwufcwa_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe) |
+| x86 | `159.0.8154.108` | 423.57 MB | `1d67f515c333b84a...` | [下载](https://dl.google.com/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
+| x64 | `159.0.8154.108` | 517.91 MB | `a011ce4370212db1...` | [下载](https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
+| arm64 | `159.0.8154.108` | 489.7 MB | `a115c172d07af47f...` | [下载](https://dl.google.com/release2/chrome/adbahxykd76asplplywvkqs6s5ga_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-7fa9f53d09e75f5a8385767851bd314c63e540ff44c1db8698788011931a28db  x86_159.0.8154.59
-af10e9d69133d9c5c2bba2a5f12303eef5103dc5e538754c501e7a026711058f  x64_159.0.8154.59
-0d798e4f20c92a1524ec6ac954e2f53fae6cb1565f6ede8ed9c324c61530fd1f  arm64_159.0.8154.59
+1d67f515c333b84aedbd3c92971af6bc4841f2d0bc7302bcc6bf775c7880b85e  x86_159.0.8154.108
+a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  x64_159.0.8154.108
+a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  arm64_159.0.8154.108
 ```
 
 </details>
@@ -71,17 +71,17 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `161.0.8218.1` | 907.45 MB | `0376f3ee5c1350d7...` | [下载](https://dl.google.com/release2/chrome/capirbbp35ngz2hqgzngmonjwa_161.0.8218.1/161.0.8218.1_chrome_installer_uncompressed.exe) |
-| x64 | `161.0.8218.0` | 742.13 MB | `ee7632f69ed4c055...` | [下载](https://dl.google.com/release2/chrome/acgknhmgdnlvcg3qrjomtkzc7k6q_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe) |
-| arm64 | `161.0.8218.0` | 693.77 MB | `17f0972bd7e0d95d...` | [下载](https://dl.google.com/release2/chrome/nzdpk7zzw4rkxvrbwaeuugzrza_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe) |
+| x86 | `161.0.8219.4` | 617.28 MB | `de099d5d2476ed9f...` | [下载](https://dl.google.com/release2/chrome/ac2kbxk2gqnqliv43atdelctm4yq_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
+| x64 | `161.0.8219.4` | 742.79 MB | `8347776ac4eaecac...` | [下载](https://dl.google.com/release2/chrome/achhjpyizwnsl7tyy64wsllccheq_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
+| arm64 | `161.0.8219.4` | 695.01 MB | `001645c5252c9092...` | [下载](https://dl.google.com/release2/chrome/acz3upgimk4clguz6j4zcxl6mssq_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-0376f3ee5c1350d7939332344f0164bb058396bc0425e26aa404d19833b3d190  x86_161.0.8218.1
-ee7632f69ed4c05526aeca529ef0741c3e3f30547c1ccb7466c876651571f76e  x64_161.0.8218.0
-17f0972bd7e0d95d96740a7dc42acd92a895f23efff5222614613bbfedc9b447  arm64_161.0.8218.0
+de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  x86_161.0.8219.4
+8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  x64_161.0.8219.4
+001645c5252c90927fd0c86827cba275ca1cac528dec5c4f58879e580d1c6255  arm64_161.0.8219.4
 ```
 
 </details>
