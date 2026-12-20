@@ -5,10 +5,7 @@
 
 ## 目录
 
-- [Stable](#stable)
-- [Beta](#beta)
-- [Dev](#dev)
-- [Canary](#canary)
+[Stable](#stable) · [Beta](#beta) · [Dev](#dev) · [Canary](#canary)
 
 ## Stable
 

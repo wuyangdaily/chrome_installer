@@ -194,11 +194,12 @@ def save_md(results, file_path="readme.md"):
         arch_order = ["x86", "x64", "arm64"]
 
         f.write("## 目录\n\n")
-        for channel in channel_order:
-            if channel in channels:
-                channel_name = channel_names.get(channel, channel.title())
-                f.write(f"- [{channel_name}](#{channel})\n")
-        f.write("\n")
+        toc = " · ".join(
+            f"[{channel_names.get(channel, channel.title())}](#{channel})"
+            for channel in channel_order
+            if channel in channels
+        )
+        f.write(toc + "\n\n")
 
         for channel in channel_order:
             if channel not in channels:
