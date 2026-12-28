@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.113 at 2026-12-28 17:03:58
+> 📝 Auto Update Chrome 159.0.8154.113 at 2026-12-29 04:28:59
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -68,17 +68,17 @@ a91f891da7dc394d904dd4edebdb4d740c5427c6b35ada580eac5c8908c73275  arm64_162.0.82
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `162.0.8243.0` | 426.62 MB | `1eaa307894254807...` | [下载](https://dl.google.com/release2/chrome/jgrviqhuvtfxeeiqgwzlaw7h4u_162.0.8243.0/162.0.8243.0_chrome_installer_uncompressed.exe) |
-| x64 | `162.0.8243.0` | 747.01 MB | `69743a92a815d0b0...` | [下载](https://dl.google.com/release2/chrome/hcbzrvnt2kqre2c5k532xkl7bi_162.0.8243.0/162.0.8243.0_chrome_installer_uncompressed.exe) |
-| arm64 | `162.0.8243.0` | 695.46 MB | `c2f8672318426ccb...` | [下载](https://dl.google.com/release2/chrome/acvvwl3sul3xq4mlobhlkyvpdm4a_162.0.8243.0/162.0.8243.0_chrome_installer_uncompressed.exe) |
+| x86 | `162.0.8244.1` | 602.8 MB | `eb7c502c1fccad1d...` | [下载](https://dl.google.com/release2/chrome/nhaartpeackn3ziilrljel6f7i_162.0.8244.1/162.0.8244.1_chrome_installer_uncompressed.exe) |
+| x64 | `162.0.8245.0` | 748.38 MB | `eb264abb8127f3ef...` | [下载](https://dl.google.com/release2/chrome/aczsw27frje6gzhpzxsmisnuitgq_162.0.8245.0/162.0.8245.0_chrome_installer_uncompressed.exe) |
+| arm64 | `162.0.8245.0` | 695.54 MB | `d70662bfa4fe6114...` | [下载](https://dl.google.com/release2/chrome/addfrublihwh6n5w2uyrukfqii5a_162.0.8245.0/162.0.8245.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-1eaa3078942548070a5bfbe66b0c8e0499817add8e7e3e963de7adddf90eaf05  x86_162.0.8243.0
-69743a92a815d0b052eef6f789b6703aa29da01426bf60567675545a7c860832  x64_162.0.8243.0
-c2f8672318426ccbefde920d21f019111d98bd12fbc6198708c92dac9b63c7c8  arm64_162.0.8243.0
+eb7c502c1fccad1dc6f9624073d721d9c197c177bcd812f38980161c02228b73  x86_162.0.8244.1
+eb264abb8127f3ef4b26749ea05a33302fbe2ef883df26506ff1e85b7334fe05  x64_162.0.8245.0
+d70662bfa4fe6114cd3d09e83cfcaa5e3d50c4b719a68d40caa7228d68541c5c  arm64_162.0.8245.0
 ```
 
 </details>
